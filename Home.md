@@ -7,7 +7,7 @@ Esta sección documenta los diagramas clave del sistema, definidos en las issues
 ## Diagrama de Clases
 
 **Issue**: [#2 - IEEE 830: Descripción general + Diagrama de Clases](https://github.com/Proyecto-Integrador-I-ISPC/Segundo-Cuatri/issues/2)  
-**Ubicación**: [`documentacion/diagramas/Diagrama Clases AquaMovil.pdf`](https://github.com/Proyecto-Integrador-I-ISPC/Segundo-Cuatri/blob/6b4da0f38de4bab392a0ccb331a5bebe73e9ebaf/documentacion/diagramas/Diagrama%20Clases%20AquaMovil.pdf)  
+**Ubicación**: [Google Drive](https://drive.google.com/file/d/1TgSbz0cYqks8qZHBE1n1HsjhbNbYfCae/view?usp=sharing)  
 **Estado**: Subido y validado
 
 **Descripción**:  
