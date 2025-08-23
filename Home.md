@@ -18,7 +18,7 @@ Define la arquitectura orientada a objetos del sistema: clases, atributos, méto
 ## Diagrama Entidad-Relación
 
 **Issue**: [#3 - IEEE 830: Requisitos funcionales + DER](https://github.com/Proyecto-Integrador-I-ISPC/Segundo-Cuatri/issues/3)  
-**Ubicación**: [Google Drive](https://drive.google.com/file/d/1V4_xMrC3MHJ6JrW6Ufy__AWrxRG4XxgQ/view?usp=sharing)  
+**Ubicación**: [Google Drive](https://drive.google.com/file/d/1S4bTSP2F0IHMwzrPjBOpOuSRaUKj1o0Y/view?usp=sharing)  
 **Estado**: Subido y validado
 
 **Descripción**:  
