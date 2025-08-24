@@ -29,3 +29,19 @@ Representa entidades, atributos y relaciones del sistema. Incluye claves primari
 ## Contexto Documental
 
 Ambos diagramas forman parte del entregable técnico y serán integrados a la wiki. Su incorporación fortalece la trazabilidad entre requisitos y arquitectura, facilitando la validación cruzada por el equipo.
+
+---
+
+## 🎥 Presentación Sprint 0
+
+**Consigna**: Al finalizar el Sprint 0, el equipo presentó un video de para ser visto por el docente (stakeholder), mostrando el trabajo realizado.
+
+**Contenido del video**:
+- **Incremento**: Se presentan las funcionalidades operativas implementadas durante el sprint.
+- **Logros**: Se describen los avances alcanzados y su relación con los objetivos del Sprint 0.
+- **Demostración**: Se realiza una demo en vivo de las funcionalidades desarrolladas.
+
+**Enlace al video**:  
+🔗 [Ver presentación Sprint 0](https://drive.google.com/file/d/1uyR4LsyvFWF59SxeVSkck-nnk2ounsJg/view?usp=sharing)
+
+> El video también fue compartido en el foro como parte de la entrega formal.
